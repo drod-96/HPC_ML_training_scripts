@@ -1,0 +1,12 @@
+
+Epoch 0, lr 0.001, train loss 0.008081, val loss 0.027203225695273718
+Epoch 40, lr 0.001, train loss 0.000116, val loss 0.01155144406904589
+Epoch 80, lr 0.001, train loss 0.000044, val loss 0.007051106583293414
+Epoch 120, lr 0.001, train loss 0.000036, val loss 0.00475923530092232
+Epoch 160, lr 0.001, train loss 0.000022, val loss 0.0038927132711895017
+Epoch 200, lr 0.0001, train loss 0.000006, val loss 0.001982831805976519
+Epoch 240, lr 0.0001, train loss 0.000003, val loss 0.0016733571095034305
+Epoch 280, lr 0.0001, train loss 0.000003, val loss 0.0014818470275937108
+Epoch 320, lr 0.0001, train loss 0.000003, val loss 0.0014449984793307492
+Epoch 400, lr 1e-05, train loss 0.000001, val loss 0.0011885649394236702
+Epoch 480, lr 1e-05, train loss 0.000001, val loss 0.0011804454511623028
